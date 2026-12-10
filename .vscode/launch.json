@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch MobileBanking.WPF",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/MobileBanking.WPF/bin/Debug/net10.0-windows/MobileBanking.WPF.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/MobileBanking.WPF/bin/Debug/net10.0-windows",
+      "stopAtEntry": false,
+      "console": "internalConsole"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "dotnet.defaultSolution": "MobileBanking.sln",
+  "files.encoding": "utf8",
+  "files.exclude": {
+    "**/.vs": true,
+    "**/bin": true,
+    "**/obj": true
+  }
+}
